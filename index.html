@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>System Plus | Portafolio Profesional</title>
+<title>System Plus | Portafolio APK</title>
 
 <style>
 body {
@@ -12,6 +12,7 @@ body {
     color: white;
 }
 
+/* HEADER */
 header {
     text-align: center;
     padding: 50px;
@@ -22,37 +23,63 @@ header h1 {
     color: #38bdf8;
 }
 
+/* SECCIONES */
 section {
     padding: 40px;
 }
 
 h2 {
     color: #38bdf8;
-    margin-bottom: 20px;
 }
 
+/* GRID */
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 25px;
 }
 
+/* TARJETAS */
 .card {
     background: #1e293b;
     padding: 20px;
     border-radius: 15px;
-    transition: 0.3s;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: aparecer 0.8s ease forwards;
     box-shadow: 0 0 15px rgba(0,0,0,0.5);
 }
 
+.card:nth-child(1){ animation-delay:0.2s;}
+.card:nth-child(2){ animation-delay:0.4s;}
+.card:nth-child(3){ animation-delay:0.6s;}
+
+@keyframes aparecer {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HOVER PRO */
 .card:hover {
-    transform: translateY(-10px);
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(56,189,248,0.6);
 }
 
 .card h3 {
     color: #22c55e;
 }
 
+/* IMAGENES */
+img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* BOTONES */
 button {
     margin-top: 10px;
     background: #38bdf8;
@@ -62,6 +89,12 @@ button {
     cursor: pointer;
 }
 
+button:hover {
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
 footer {
     text-align: center;
     padding: 30px;
@@ -75,24 +108,28 @@ footer {
 
 <header>
     <h1>System Plus</h1>
-    <p>Soluciones en Aplicaciones APK Profesionales</p>
+    <p>Portafolio Profesional de Aplicaciones APK</p>
 </header>
 
 <!-- INVENTARIO -->
 <section>
     <h2>📦 Sistemas de Inventario</h2>
     <div class="grid">
+
         <div class="card">
+            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d">
             <h3>Inventario Básico</h3>
-            <p>Control de productos, stock y alertas.</p>
-            <button>Ver APK</button>
+            <p>Control de productos y stock.</p>
+            <a href="#"><button>Ver APK</button></a>
         </div>
 
         <div class="card">
+            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d">
             <h3>Inventario Pro</h3>
-            <p>Gestión avanzada con reportes y usuarios.</p>
-            <button>Ver APK</button>
+            <p>Gestión avanzada con reportes.</p>
+            <a href="#"><button>Ver APK</button></a>
         </div>
+
     </div>
 </section>
 
@@ -100,17 +137,21 @@ footer {
 <section>
     <h2>💰 Sistemas de Ventas</h2>
     <div class="grid">
+
         <div class="card">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d">
             <h3>Punto de Venta (POS)</h3>
-            <p>Ventas rápidas, tickets y control de caja.</p>
-            <button>Ver APK</button>
+            <p>Ventas rápidas y control de caja.</p>
+            <a href="#"><button>Ver APK</button></a>
         </div>
 
         <div class="card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
             <h3>Ventas Móvil</h3>
             <p>Registro de ventas desde el celular.</p>
-            <button>Ver APK</button>
+            <a href="#"><button>Ver APK</button></a>
         </div>
+
     </div>
 </section>
 
@@ -118,17 +159,21 @@ footer {
 <section>
     <h2>🔄 Sistemas Combinados</h2>
     <div class="grid">
+
         <div class="card">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d">
             <h3>Inventario + Ventas</h3>
             <p>Sistema completo integrado.</p>
-            <button>Ver APK</button>
+            <a href="#"><button>Ver APK</button></a>
         </div>
 
         <div class="card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
             <h3>ERP Básico</h3>
-            <p>Gestión de negocio integral.</p>
-            <button>Ver APK</button>
+            <p>Gestión empresarial integral.</p>
+            <a href="#"><button>Ver APK</button></a>
         </div>
+
     </div>
 </section>
 
@@ -136,17 +181,21 @@ footer {
 <section>
     <h2>🏃 Apps Deportivas</h2>
     <div class="grid">
+
         <div class="card">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc">
             <h3>Gestión Deportiva</h3>
-            <p>Control de equipos, jugadores y ligas.</p>
-            <button>Ver APK</button>
+            <p>Control de equipos y jugadores.</p>
+            <a href="#"><button>Ver APK</button></a>
         </div>
 
         <div class="card">
+            <img src="https://images.unsplash.com/photo-1571019613914-85f342c1d4b6">
             <h3>Entrenamiento Personal</h3>
-            <p>Rutinas, progreso y seguimiento.</p>
-            <button>Ver APK</button>
+            <p>Rutinas y seguimiento físico.</p>
+            <a href="#"><button>Ver APK</button></a>
         </div>
+
     </div>
 </section>
 
@@ -154,17 +203,21 @@ footer {
 <section>
     <h2>🚀 Otros Sistemas</h2>
     <div class="grid">
+
         <div class="card">
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3">
             <h3>Control Financiero</h3>
-            <p>Registro de ingresos y gastos.</p>
-            <button>Ver APK</button>
+            <p>Gestión de ingresos y gastos.</p>
+            <a href="#"><button>Ver APK</button></a>
         </div>
 
         <div class="card">
+            <img src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b">
             <h3>Reservas Online</h3>
             <p>Gestión de citas y reservas.</p>
-            <button>Ver APK</button>
+            <a href="#"><button>Ver APK</button></a>
         </div>
+
     </div>
 </section>
 
